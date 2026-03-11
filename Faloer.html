@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FALO 品牌宣言 - Force Cheng x FALO</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Noto+Sans+TC:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Force Color 定义 */
+            --force-color: #FF5C00;
+            --force-dark: #1A1A1A;
+            --force-light: #F9FAFB;
+        }
+        body {
+            font-family: 'Inter', 'Noto Sans TC', sans-serif;
+            background-color: var(--force-light);
+            color: #333;
+            line-height: 1.7;
+        }
+        .force-bg { background-color: var(--force-color); }
+        .force-text { color: var(--force-color); }
+        .force-border { border-color: var(--force-color); }
+        
+        /* GitHub-friendly Typography */
+        .prose h1, .prose h2, .prose h3 {
+            color: var(--force-dark);
+            font-weight: 700;
+            border-bottom: 1px solid #eaecef;
+            padding-bottom: 0.3em;
+            margin-top: 1.5em;
+        }
+        .prose blockquote {
+            border-left: 0.25em solid var(--force-color);
+            color: #6a737d;
+            padding: 0 1em;
+            background: #fff;
+            font-style: italic;
+        }
+        .prose table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+        }
+        .prose th, .prose td {
+            border: 1px solid #dfe2e5;
+            padding: 8px 13px;
+        }
+        .prose tr:nth-child(2n) {
+            background-color: #f6f8fa;
+        }
+        .prose th {
+            background-color: #f6f8fa;
+        }
+        
+        /* Custom UI Elements */
+        .hero-gradient {
+            background: linear-gradient(135deg, var(--force-dark) 0%, #333 100%);
+        }
+        .card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            transition: transform 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header / Hero Section -->
+    <header class="hero-gradient text-white py-16 px-6 text-center md:py-24">
+        <div class="max-w-4xl mx-auto">
+            <div class="inline-block px-4 py-1 rounded-full force-bg text-sm font-bold mb-4 tracking-widest uppercase">
+                Manifesto 2026
+            </div>
+            <h1 class="text-3xl md:text-5xl font-bold mb-6 tracking-tight">
+                給 FALOer 的一封話
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-300 font-light max-w-2xl mx-auto">
+                為什麼我們走的是一條不同的 AI 路
+            </p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-4xl mx-auto px-6 py-12">
+        
+        <!-- Quote Section -->
+        <div class="prose max-w-none mb-12">
+            <blockquote class="text-xl py-4 my-8">
+                「這不是一場關於工具的競賽，而是一場關於系統與思維的變革。」
+            </blockquote>
+        </div>
+
+        <!-- Sections -->
+        <article class="prose max-w-none space-y-12">
+            
+            <section id="section-1">
+                <h2>一、 現狀：工具熱潮 vs. 系統深度</h2>
+                <p>在 AI 爆發的時代，市場上充滿了大量的內容創作者：</p>
+                <ul class="list-disc pl-6 space-y-2">
+                    <li><strong class="force-text">教工具者</strong>：追求新功能、新介面的快速更新。</li>
+                    <li><strong class="force-text">教 Prompt 者</strong>：專注於指令微調與咒語組合。</li>
+                    <li><strong class="force-text">分享新聞者</strong>：追逐流量與產業動態。</li>
+                </ul>
+                <p>這些內容有其價值，但大多數僅停留在「如何使用 AI」的層次。而在 FALO 的世界裡，我們關注的是：<span class="font-bold underline decoration-force-color">AI 如何變成一個真正的系統</span>。</p>
+            </section>
+
+            <section id="section-2" class="bg-white p-8 rounded-xl border-l-4 force-border shadow-sm">
+                <h2>二、 核心理念：工具只是入口，不是終點</h2>
+                <p>學會 ChatGPT、Claude 或 Gemini 只是第一步。真正能產生量級差異（Scale）的關鍵在於解決以下問題：</p>
+                <div class="grid md:grid-cols-2 gap-4 mt-6">
+                    <div class="p-4 border border-gray-100 rounded-lg bg-gray-50">
+                        <h4 class="font-bold force-text mb-2">流程融合</h4>
+                        <p class="text-sm text-gray-600">AI 如何無縫嵌入現有的工作流？</p>
+                    </div>
+                    <div class="p-4 border border-gray-100 rounded-lg bg-gray-50">
+                        <h4 class="font-bold force-text mb-2">知識轉化</h4>
+                        <p class="text-sm text-gray-600">AI 如何驅動組織的知識系統？</p>
+                    </div>
+                    <div class="p-4 border border-gray-100 rounded-lg bg-gray-50">
+                        <h4 class="font-bold force-text mb-2">企業賦能</h4>
+                        <p class="text-sm text-gray-600">AI 如何轉化為可複製、可傳承的企業能力？</p>
+                    </div>
+                    <div class="p-4 border border-gray-100 rounded-lg bg-gray-50">
+                        <h4 class="font-bold force-text mb-2">人機協作</h4>
+                        <p class="text-sm text-gray-600">AI 如何與人類智慧形成互補的共生架構？</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="section-3">
+                <h2>三、 AI 時代稀缺的四種能力</h2>
+                <p>我們認為，未來的競爭力不再是「操作」，而是「定義」：</p>
+                <div class="overflow-x-auto">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>核心能力</th>
+                                <th>描述</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="font-bold">1. 系統思維</td>
+                                <td>具備整合 AI、數據、流程與人的系統設計能力。</td>
+                            </tr>
+                            <tr>
+                                <td class="font-bold">2. 知識管理</td>
+                                <td>讓組織知識可被 AI 檢索、整理、並無限放大其價值。</td>
+                            </tr>
+                            <tr>
+                                <td class="font-bold">3. 治理與風險</td>
+                                <td>建立 AI 倫理、安全與企業應用的合規邊界。</td>
+                            </tr>
+                            <tr>
+                                <td class="font-bold">4. 人機協作</td>
+                                <td>重新定義工作職責，讓 AI 放大人的價值而非取代人。</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="section-4">
+                <h2>四、 FALO Methodology (F.A.L.O. 方法論)</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4 mt-8">
+                    <div class="card p-6 border-t-4 force-border text-center">
+                        <div class="text-3xl font-black force-text mb-2">F</div>
+                        <div class="font-bold mb-2">Fast</div>
+                        <p class="text-xs text-gray-500">快速實驗與敏捷迭代</p>
+                    </div>
+                    <div class="card p-6 border-t-4 force-border text-center">
+                        <div class="text-3xl font-black force-text mb-2">A</div>
+                        <div class="font-bold mb-2">Audit</div>
+                        <p class="text-xs text-gray-500">檢視治理與驗證能力</p>
+                    </div>
+                    <div class="card p-6 border-t-4 force-border text-center">
+                        <div class="text-3xl font-black force-text mb-2">L</div>
+                        <div class="font-bold mb-2">Lean</div>
+                        <p class="text-xs text-gray-500">精益架構與高效運作</p>
+                    </div>
+                    <div class="card p-6 border-t-4 force-border text-center">
+                        <div class="text-3xl font-black force-text mb-2">O</div>
+                        <div class="font-bold mb-2">Open</div>
+                        <p class="text-xs text-gray-500">開放協作與社群鏈結</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="section-5">
+                <h2>五、 誰是 FALOer？</h2>
+                <p>FALOer 不是粉絲，而是 <strong class="force-text">AI 時代的探索者與建構師</strong>。</p>
+                <div class="bg-gray-900 text-white p-8 rounded-xl mt-6">
+                    <p class="mb-4 text-gray-400">無論你的身份，如果你希望將 AI 轉化為：</p>
+                    <ol class="space-y-4">
+                        <li class="flex items-center">
+                            <span class="w-8 h-8 rounded-full force-bg flex items-center justify-center mr-3 font-bold">1</span>
+                            更好的生產力工具
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-8 h-8 rounded-full force-bg flex items-center justify-center mr-3 font-bold">2</span>
+                            更穩定的業務系統
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-8 h-8 rounded-full force-bg flex items-center justify-center mr-3 font-bold">3</span>
+                            更聰明的生活方式
+                        </li>
+                    </ol>
+                </div>
+            </section>
+
+            <section id="section-6" class="text-center py-12">
+                <h2 class="border-none">六、 我們的承諾：走一段更遠的路</h2>
+                <p class="max-w-2xl mx-auto text-lg italic">
+                    教工具能獲得短期的流量，但教方法論、系統與知識才能帶來長期的改變。
+                </p>
+                <p class="mt-6 font-bold text-xl">
+                    領帶 FALOer 走得 <span class="force-text">更遠、更穩、更有主體性</span>。
+                </p>
+            </section>
+
+        </article>
+    </main>
+
+    <!-- Footer / Copyright -->
+    <footer class="bg-gray-100 py-12 border-t border-gray-200">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <div class="flex justify-center items-center space-x-4 mb-6">
+                <span class="h-px w-8 bg-gray-300"></span>
+                <span class="font-bold tracking-widest text-gray-400 uppercase">Force Cheng × FALO</span>
+                <span class="h-px w-8 bg-gray-300"></span>
+            </div>
+            <p class="text-gray-500 text-sm">
+                &copy; 2026 Force Cheng x FALO. All Rights Reserved.
+            </p>
+            <p class="text-gray-400 text-xs mt-2">
+                最後更新：2026.03.11
+            </p>
+        </div>
+    </footer>
+
+    <!-- Simple Scroll Interaction -->
+    <script>
+        // Smooth scrolling for anchor links if needed in future
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
